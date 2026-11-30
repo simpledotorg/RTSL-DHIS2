@@ -30,3 +30,4 @@ config/spring.rb
 # OS generated files
 .DS_Store
 .DS_Store?
+desktop.ini
